@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "One Line: The Worst Advice You Ever Actually Followed": one funny line, at most 140 characters, naming the worst advice actually followed and what it cost. main.py writes it to /output/entry.txt.
